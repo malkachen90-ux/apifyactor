@@ -1,0 +1,13 @@
+{
+  "name": "apify-ad-stack-performance-analyzer",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Apify Actor for ad stack & consent scanning.",
+  "scripts": { "start": "node src/main.js" },
+  "dependencies": {
+    "apify": "^3.0.0",
+    "crawlee": "^3.7.0",
+    "got-scraping": "^4.1.0",
+    "playwright": "^1.47.0"
+  }
+}
